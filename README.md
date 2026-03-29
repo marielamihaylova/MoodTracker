@@ -1,1 +1,2 @@
 # MoodTracker
+This mood tracker is a very simple web-based app. First I created the index.html file, then the style.css file and at the end the script.js file. All the files are done following the tutorial from canvas. It is like a mood diary and can be used, for example, when treating depression or anxiety symptoms, to follow how medications or counselling work; or how various treatments, activities and foods work.
